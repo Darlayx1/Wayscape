@@ -1,0 +1,19 @@
+{
+  "name": "wayscape",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wayscape — Game kreatif pembangunan jalan, dekorasi lingkungan, dan simulasi lalu lintas hidup 24 jam.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}
